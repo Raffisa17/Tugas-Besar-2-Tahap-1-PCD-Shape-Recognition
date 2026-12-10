@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated output
+output/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Sensitive configuration
+.env
+.streamlit/secrets.toml
+
+# Operating system
+.DS_Store
+Thumbs.db
