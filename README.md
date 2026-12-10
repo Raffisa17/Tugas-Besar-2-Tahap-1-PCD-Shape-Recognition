@@ -136,6 +136,8 @@ The application provides six interactive stages:
 ## Author
 
 Mochamad Raffi Sidiq Awaludin
+Adhanafi Ilyasa Sutejo
+Azzumardi Azzra
 
 Informatics — Telkom University
 
